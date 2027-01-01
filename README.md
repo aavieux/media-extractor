@@ -4,6 +4,20 @@
 
 Chrome extension: hover over anything on a page, click, and the original image opens in a new tab on its own.
 
+## Screenshots
+
+Hover over a photo: it gets outlined, even through the caption overlay on top of it.
+
+![Hovering a gallery tile](screenshots/1-hover-gallery.png)
+
+It also finds images set as CSS backgrounds, like this banner.
+
+![Hovering a background image](screenshots/2-background-image.png)
+
+Click, and the original image opens on its own in a new tab.
+
+![The original image in a new tab](screenshots/3-original-in-new-tab.png)
+
 ## Install
 
 1. Open `chrome://extensions`.
